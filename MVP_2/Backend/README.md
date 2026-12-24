@@ -18,10 +18,10 @@ Postman for testing APIs: https://www.postman.com/
 Follow these steps to set up and run your backend project.
 
 # Step 1: Clone the Repository
-git clone https://github.com/Icon1cc/MD-Corp-Ranks-MVP-2.git
+git clone https://github.com/Politecnico-Di-Milano-CSE/md-corp-ranks.git
 
 # Step 2: Navigate into Your Project
-cd Backend
+cd md-corp-ranks/MVP_2/Backend
 
 # Step 3: Verify Dependencies
 Verify the Maven Wrapper:
